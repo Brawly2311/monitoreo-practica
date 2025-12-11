@@ -1,0 +1,11 @@
+# Docker 
+.dockerignore 
+Dockerfile 
+ECHO est  activado.
+# IDE 
+.vscode/ 
+.idea/ 
+ECHO est  activado.
+# Sistema 
+Thumbs.db 
+.DS_Store 
